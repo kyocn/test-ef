@@ -1,0 +1,17 @@
+/app/src/main/java/com/contosouniversity/repository/DepartmentRepository.java
+/app/src/main/java/com/contosouniversity/entity/Person.java
+/app/src/main/java/com/contosouniversity/entity/OfficeAssignment.java
+/app/src/main/java/com/contosouniversity/entity/Student.java
+/app/src/main/java/com/contosouniversity/ContosoUniversityApplication.java
+/app/src/main/java/com/contosouniversity/repository/EnrollmentRepository.java
+/app/src/main/java/com/contosouniversity/repository/StudentRepository.java
+/app/src/main/java/com/contosouniversity/entity/Course.java
+/app/src/main/java/com/contosouniversity/config/DatabaseInitializer.java
+/app/src/main/java/com/contosouniversity/entity/Department.java
+/app/src/main/java/com/contosouniversity/repository/InstructorRepository.java
+/app/src/main/java/com/contosouniversity/entity/Enrollment.java
+/app/src/main/java/com/contosouniversity/entity/Grade.java
+/app/src/main/java/com/contosouniversity/repository/OfficeAssignmentRepository.java
+/app/src/main/java/com/contosouniversity/controller/StudentController.java
+/app/src/main/java/com/contosouniversity/repository/CourseRepository.java
+/app/src/main/java/com/contosouniversity/entity/Instructor.java

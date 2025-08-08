@@ -1,0 +1,17 @@
+com/contosouniversity/repository/InstructorRepository.class
+com/contosouniversity/config/DatabaseInitializer.class
+com/contosouniversity/entity/Student.class
+com/contosouniversity/repository/CourseRepository.class
+com/contosouniversity/entity/Course.class
+com/contosouniversity/repository/DepartmentRepository.class
+com/contosouniversity/entity/Enrollment.class
+com/contosouniversity/entity/OfficeAssignment.class
+com/contosouniversity/entity/Instructor.class
+com/contosouniversity/repository/OfficeAssignmentRepository.class
+com/contosouniversity/repository/StudentRepository.class
+com/contosouniversity/repository/EnrollmentRepository.class
+com/contosouniversity/entity/Person.class
+com/contosouniversity/ContosoUniversityApplication.class
+com/contosouniversity/entity/Grade.class
+com/contosouniversity/controller/StudentController.class
+com/contosouniversity/entity/Department.class
